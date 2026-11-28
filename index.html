@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aanchal Saini – Performance Marketer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5ff;--surface:#fff;--ink:#14173a;--muted:#5d6188;--line:#e3e0f7;--p:#6d3df2;--p2:#4a4cf0;--soft:#ece6ff;--navy:#101536;--on-navy:#fff;--shadow:0 10px 30px rgba(80,60,190,.10);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1028;--surface:#171a3d;--ink:#f1f0ff;--muted:#a9acd6;--line:#2a2e5e;--soft:#241f58;--navy:#080a1f;--shadow:0 10px 30px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0e1028;--surface:#171a3d;--ink:#f1f0ff;--muted:#a9acd6;--line:#2a2e5e;--soft:#241f58;--navy:#080a1f;--shadow:0 10px 30px rgba(0,0,0,.4)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2{font-family:"Playfair Display",Georgia,serif;margin:0;line-height:1.1}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo b{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;display:grid;place-items:center;font-family:"Playfair Display",serif}
+.links{display:flex;gap:26px;font-size:14px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--p)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;border:1.5px solid var(--p);color:var(--p);background:transparent;cursor:pointer}
+.btn.fill{background:linear-gradient(90deg,var(--p2),var(--p));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(90,60,230,.3)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding:44px 0 56px}
+.hi{color:var(--p);font-family:"Playfair Display",serif;font-size:30px;font-weight:700}
+h1{font-size:clamp(44px,7vw,72px);margin:4px 0 10px}
+h1 span{background:linear-gradient(90deg,var(--p2),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:22px;font-weight:500;margin:0 0 16px}
+.hero p.lead{color:var(--muted);max-width:440px;margin:0 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.visual{position:relative;min-height:340px;display:grid;place-items:center}
+.blob{position:absolute;inset:0;background:var(--soft);border-radius:58% 42% 52% 48%/48% 56% 44% 52%}
+.dash{position:relative;width:86%;background:var(--surface);border-radius:22px;padding:20px;box-shadow:var(--shadow)}
+.dash h3{margin:0 0 12px;font-size:14px;color:var(--muted);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kpi{background:var(--bg);border-radius:14px;padding:12px}
+.kpi b{display:block;font-size:22px;color:var(--p)}
+.kpi small{color:var(--muted);font-size:12px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:16px}
+.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(var(--p),var(--p2))}
+.badge{position:absolute;top:0;right:4px;width:96px;height:96px;border-radius:50%;background:var(--surface);box-shadow:var(--shadow);display:grid;place-items:center;text-align:center;font-size:11px;font-weight:700;color:var(--p);line-height:1.3;padding:10px}
+.note{position:absolute;left:0;bottom:6px;font-family:"Playfair Display",serif;font-style:italic;color:var(--p);font-size:15px;max-width:150px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+h2{font-size:32px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:13px;font-weight:600;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--p);color:#fff;border-color:var(--p)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work{background:var(--bg);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.work[hidden]{display:none}
+.thumb{height:150px;padding:18px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.thumb b{font-size:34px;font-family:"Playfair Display",serif;line-height:1}
+.thumb span{font-size:13px;opacity:.9}
+.t1{background:linear-gradient(135deg,#1b1f6b,#5a3df0)}.t2{background:linear-gradient(135deg,#0f7b6c,#46c8a0)}.t3{background:linear-gradient(135deg,#7a2a8f,#e0569a)}
+.work div.txt{padding:14px 18px 18px}
+.work h3{margin:0;font-size:17px}
+.work p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 30px;margin-top:26px}
+.svc{display:flex;gap:14px}
+.ico{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:20px}
+.svc h3{margin:0 0 2px;font-size:16px}.svc p{margin:0;color:var(--muted);font-size:14px}
+.sec{padding:56px 0 0}
+.band{margin-top:56px;background:linear-gradient(90deg,var(--soft),color-mix(in srgb,var(--soft) 60%,#b9d3ff));border-radius:30px;padding:28px 32px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:22px;align-items:center}
+.band q{font-family:"Playfair Display",serif;font-size:19px;font-weight:700;quotes:"“" "”"}
+.stat{text-align:center;border-left:1px solid var(--line);padding-left:16px}
+.stat b{display:block;font-family:"Playfair Display",serif;font-size:30px;color:var(--p)}
+.stat small{color:var(--muted)}
+footer{margin-top:56px;background:var(--navy);color:var(--on-navy);border-radius:44px 44px 0 0;padding:40px 0 34px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 10px;font-size:15px}
+footer p,footer a{display:block;color:#c3c6ee;font-size:14px;margin:4px 0}
+footer a:hover{color:#fff}
+@media(max-width:820px){.links{display:none}.hero,.grid3,.services,footer .wrap{grid-template-columns:1fr}.band{grid-template-columns:1fr 1fr 1fr}.band q{grid-column:1/-1}.stat:nth-child(2){border-left:0;padding-left:0}.visual{min-height:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#home"><b>A</b>Aanchal Saini</a>
+<div class="links"><a href="#home">Home</a><a href="#work">Case studies</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<a class="btn fill" href="#contact">Get in touch</a>
+</div></nav>
+
+<main class="wrap" id="home">
+<section class="hero">
+<div>
+<div class="hi">Hello, I’m</div>
+<h1>Aanchal <span>Saini</span></h1>
+<p class="role">Performance Marketer</p>
+<p class="lead">I run paid ads on Meta and Google that bring real sales, not just clicks. I track every rupee and grow brands with clear numbers.</p>
+<div class="cta"><a class="btn fill" href="#work">View my work</a><a class="btn" href="#contact">Hire me</a></div>
+</div>
+<div class="visual">
+<div class="blob" aria-hidden="true"></div>
+<div class="dash">
+<h3>Sample campaign report</h3>
+<div class="kpis"><div class="kpi"><b>4.2x</b><small>ROAS</small></div><div class="kpi"><b>−38%</b><small>Cost per sale</small></div><div class="kpi"><b>2.1x</b><small>Revenue</small></div></div>
+<div class="bars" aria-hidden="true"><i style="height:30%"></i><i style="height:42%"></i><i style="height:38%"></i><i style="height:58%"></i><i style="height:70%"></i><i style="height:88%"></i></div>
+</div>
+<div class="badge">Open for new projects</div>
+<div class="note">Turning ad spend into growth</div>
+</div>
+</section>
+
+<section class="panel" id="work">
+<div class="head"><h2>Case studies</h2>
+<div class="tabs" role="group" aria-label="Filter work">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="meta">Meta Ads</button><button aria-pressed="false" data-f="google">Google Ads</button><button aria-pressed="false" data-f="ecom">E-commerce</button>
+</div></div>
+<div class="grid3">
+<article class="work" data-c="meta ecom"><div class="thumb t1"><b>4.5x ROAS</b><span>Sample result</span></div><div class="txt"><h3>Fashion brand</h3><p>Meta Ads · E-commerce</p></div></article>
+<article class="work" data-c="google"><div class="thumb t2"><b>−42% CPA</b><span>Sample result</span></div><div class="txt"><h3>Education company</h3><p>Google Ads · Lead generation</p></div></article>
+<article class="work" data-c="meta ecom"><div class="thumb t3"><b>3x sales</b><span>Sample result</span></div><div class="txt"><h3>Beauty store</h3><p>Meta Ads · E-commerce</p></div></article>
+</div>
+</section>
+
+<section class="sec" id="services">
+<h2>What I do</h2>
+<div class="services">
+<div class="svc"><div class="ico" style="background:#6d3df2">M</div><div><h3>Meta Ads</h3><p>Facebook and Instagram ads that find buyers and keep them.</p></div></div>
+<div class="svc"><div class="ico" style="background:#3d7bf2">G</div><div><h3>Google Ads</h3><p>Search, Shopping and YouTube ads for people ready to buy.</p></div></div>
+<div class="svc"><div class="ico" style="background:#2fb36b">%</div><div><h3>Conversion tracking</h3><p>Clean pixel and GA4 setup so every sale is counted right.</p></div></div>
+<div class="svc"><div class="ico" style="background:#9b4de0">↗</div><div><h3>Testing and scaling</h3><p>Test ads and pages, keep what works, and grow the budget safely.</p></div></div>
+</div>
+</section>
+
+<section class="band">
+<q>Good marketing is not luck. It is testing, learning and doing it again.</q>
+<div class="stat"><b>₹50L+</b><small>Ad spend managed</small></div>
+<div class="stat"><b>30+</b><small>Happy clients</small></div>
+<div class="stat"><b>5+</b><small>Years of work</small></div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<div><div class="logo"><b>A</b>Aanchal Saini</div><p>Performance marketing that pays for itself.</p></div>
+<div><h4>Get in touch</h4><a href="mailto:hello@example.com">hello@example.com</a><p>India · Work with clients anywhere</p></div>
+<div><h4>Follow along</h4><a href="#">LinkedIn</a><a href="#">Instagram</a></div>
+</div></footer>
+
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+b.addEventListener('click',function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+var f=b.dataset.f;
+document.querySelectorAll('.work').forEach(function(w){w.hidden=!(f==='all'||w.dataset.c.split(' ').indexOf(f)>-1)});
+});
+});
+</script>
+</body>
+</html>
