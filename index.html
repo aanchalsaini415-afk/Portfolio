@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aanchal Saini – Performance Marketer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#home"><b>A</b>Aanchal Saini</a>
+<div class="links"><a href="#home">Home</a><a href="#work">Case studies</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<a class="btn fill" href="#contact">Get in touch</a>
+</div></nav>
+
+<main class="wrap" id="home">
+<section class="hero">
+<div>
+<div class="hi">Hello, I’m</div>
+<h1>Aanchal <span>Saini</span></h1>
+<p class="role">Performance Marketer</p>
+<p class="lead">I run paid ads on Meta and Google that bring real sales, not just clicks. I track every rupee and grow brands with clear numbers.</p>
+<div class="cta"><a class="btn fill" href="#work">View my work</a><a class="btn" href="#contact">Hire me</a></div>
+</div>
+<div class="visual">
+<div class="blob" aria-hidden="true"></div>
+<div class="dash">
+<h3>Sample campaign report</h3>
+<div class="kpis"><div class="kpi"><b>4.2x</b><small>ROAS</small></div><div class="kpi"><b>−38%</b><small>Cost per sale</small></div><div class="kpi"><b>2.1x</b><small>Revenue</small></div></div>
+<div class="bars" aria-hidden="true"><i style="height:30%"></i><i style="height:42%"></i><i style="height:38%"></i><i style="height:58%"></i><i style="height:70%"></i><i style="height:88%"></i></div>
+</div>
+<div class="badge">Open for new projects</div>
+<div class="note">Turning ad spend into growth</div>
+</div>
+</section>
+
+<section class="panel" id="work">
+<div class="head"><h2>Case studies</h2>
+<div class="tabs" role="group" aria-label="Filter work">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="meta">Meta Ads</button><button aria-pressed="false" data-f="google">Google Ads</button><button aria-pressed="false" data-f="ecom">E-commerce</button>
+</div></div>
+<div class="grid3">
+<article class="work" data-c="meta ecom"><div class="thumb t1"><b>4.5x ROAS</b><span>Sample result</span></div><div class="txt"><h3>Fashion brand</h3><p>Meta Ads · E-commerce</p></div></article>
+<article class="work" data-c="google"><div class="thumb t2"><b>−42% CPA</b><span>Sample result</span></div><div class="txt"><h3>Education company</h3><p>Google Ads · Lead generation</p></div></article>
+<article class="work" data-c="meta ecom"><div class="thumb t3"><b>3x sales</b><span>Sample result</span></div><div class="txt"><h3>Beauty store</h3><p>Meta Ads · E-commerce</p></div></article>
+</div>
+</section>
+
+<section class="sec" id="services">
+<h2>What I do</h2>
+<div class="services">
+<div class="svc"><div class="ico" style="background:#6d3df2">M</div><div><h3>Meta Ads</h3><p>Facebook and Instagram ads that find buyers and keep them.</p></div></div>
+<div class="svc"><div class="ico" style="background:#3d7bf2">G</div><div><h3>Google Ads</h3><p>Search, Shopping and YouTube ads for people ready to buy.</p></div></div>
+<div class="svc"><div class="ico" style="background:#2fb36b">%</div><div><h3>Conversion tracking</h3><p>Clean pixel and GA4 setup so every sale is counted right.</p></div></div>
+<div class="svc"><div class="ico" style="background:#9b4de0">↗</div><div><h3>Testing and scaling</h3><p>Test ads and pages, keep what works, and grow the budget safely.</p></div></div>
+</div>
+</section>
+
+<section class="band">
+<q>Good marketing is not luck. It is testing, learning and doing it again.</q>
+<div class="stat"><b>₹50L+</b><small>Ad spend managed</small></div>
+<div class="stat"><b>30+</b><small>Happy clients</small></div>
+<div class="stat"><b>5+</b><small>Years of work</small></div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<div><div class="logo"><b>A</b>Aanchal Saini</div><p>Performance marketing that pays for itself.</p></div>
+<div><h4>Get in touch</h4><a href="mailto:hello@example.com">hello@example.com</a><p>India · Work with clients anywhere</p></div>
+<div><h4>Follow along</h4><a href="#">LinkedIn</a><a href="#">Instagram</a></div>
+</div></footer>
+
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+b.addEventListener('click',function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+var f=b.dataset.f;
+document.querySelectorAll('.work').forEach(function(w){w.hidden=!(f==='all'||w.dataset.c.split(' ').indexOf(f)>-1)});
+});
+});
+</script>
+</body>
+</html>
